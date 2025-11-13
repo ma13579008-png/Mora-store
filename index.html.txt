@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mora Store | مجموعة الشتاء الفاخرة 2025</title>
+    <style>
+        /* خطوة Shopify: يجب نقل هذا الكود بالكامل إلى ملف CSS أو وضعه داخل وسم <style> في ملف القالب */
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+        body {
+            font-family: 'Cairo', 'Poppins', sans-serif;
+            margin: 0;
+            background: linear-gradient(135deg, #2f2f2f, #6e6b64);
+            color: #f8f8f8;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: rgba(0,0,0,0.9);
+            color: #f2c94c;
+            text-align: center;
+            padding: 25px 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.8em; 
+            letter-spacing: 2px;
+            font-weight: 600;
+        }
+
+        header p {
+            font-size: 1.1em;
+            color: #ddd;
+            margin-top: 5px;
+            margin-bottom: 8px;
+        }
+
+        .contact {
+            font-size: 1.1em;
+            color: #f2c94c;
+            font-weight: 600;
+            margin-top: 5px;
+        }
+
+        .hero {
+            background: 
+                linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), 
+                url('https://images.unsplash.com/photo-1606813909189-5b0f0a62e0d8?auto=format&fit=crop&w=1400&q=80') 
+                no-repeat center/cover;
+            height: 450px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.9);
+            font-size: 3em;
+            font-weight: 600; 
+            letter-spacing: 2px;
+            padding: 0 20px;
+        }
+
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            padding: 80px 20px;
+        }
+
+        .product {
+            background-color: rgba(255,255,255,0.08); 
+            border-radius: 15px;
+            width: 300px; 
+            text-align: center;
+            padding-bottom: 20px;
+            transition: all 0.4s ease-in-out;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.15); 
+            overflow: hidden;
+        }
+
+        .product:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+        }
+
+        .product img {
+            width: 100%;
+            height: 350px; 
+            object-fit: cover;
+            border-radius: 15px 15px 0 0;
+            cursor: pointer;
+            transition: transform 0.4s;
+        }
+
+        .product:hover img {
+            transform: scale(1.03);
+        }
+
+        .product h3 {
+            margin: 20px 0 8px;
+            color: #f2c94c;
+            font-size: 1.5em;
+            font-weight: 600;
+        }
+
+        .product p {
+            color: #ddd;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+            font-weight: 400;
+        }
+        
+        /* تصميم قائمة اختيار المقاس */
+        .size-select-container {
+            margin-bottom: 20px;
+        }
+
+        .size-select-container label {
+            display: block;
+            margin-bottom: 8px;
+            color: #ccc;
+            font-size: 0.9em;
+        }
+
+        .size-select-container select {
+            padding: 8px 15px;
+            border-radius: 6px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            background-color: rgba(0, 0, 0, 0.3);
+            color: #f8f8f8;
+            font-size: 1em;
+            cursor: pointer;
+            width: 80%;
+            appearance: none; 
+        }
+        
+        .product button {
+            background-color: #f2c94c;
+            color: #111;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 1em;
+            transition: all 0.3s ease-in-out;
+        }
+
+        .product button:hover {
+            background-color: #ffe27a;
+            transform: scale(1.05);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+
+        footer {
+            background-color: rgba(0,0,0,0.9);
+            color: #ccc;
+            text-align: center;
+            padding: 30px 10px;
+            font-size: 1em;
+            margin-top: 50px;
+        }
+
+        footer a {
+            color: #f2c94c;
+            text-decoration: none;
+            margin: 0 12px;
+            transition: 0.3s;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+            color: #ffe27a;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Mora Store 🛒</h1>
+    <p>مجموعة الشتاء الفاخرة 2025</p>
+    <p class="contact">للتواصل السريع: 📞 +20 122 030 8550</p>
+</header>
+
+<section class="hero">
+    هنا في تمييز وبس 😉💯
+</section>
+
+<section class="products">
+
+    <div class="product">
+        <img src="uploaded:image.png-0d7309d7-5278-49f6-949e-4eaf8701350f" alt="سويت شيرت رجالي أسود Mora Hero">
+        <h3>Mora Hero Sweatshirt</h3>
+        <p>500 جنيه مصري</p>
+        
+        <div class="size-select-container">
+            <label for="size-sweatshirt">اختر المقاس:</label>
+            <select id="size-sweatshirt">
+                <option value="S" selected>S (صغير)</option>
+                <option value="M">M (متوسط)</option>
+                <option value="L">L (كبير)</option>
+                <option value="XL">XL (كبير جداً)</option>
+                <option value="X">X (خاص)</option> 
+                <option value="2XL">2XL (مقاس خاص)</option>
+            </select>
+        </div>
+
+        <div class="size-select-container">
+            <label for="color-sweatshirt">اختر اللون:</label>
+            <select id="color-sweatshirt">
+                <option value="أسود" selected>أسود</option>
+                <option value="أبيض">أبيض</option>
+            </select>
+        </div>
+        
+        <button onclick="sendWhatsAppOrder('Mora Hero Sweatshirt', 500, 'size-sweatshirt', 'color-sweatshirt')">
+            شراء عبر واتسآب 💬
+        </button>
+    </div>
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1618354691510-54a3fc9427b?q=80&w=600&auto=format&fit=crop" alt="جاكيت شتوي كلاسيك أسود">
+        <h3>Classic Winter Jacket</h3>
+        <p>2950 جنيه مصري</p>
+        
+        <div class="size-select-container">
+            <label for="size-jacket">اختر المقاس:</label>
+            <select id="size-jacket">
+                <option value="S" selected>S (صغير)</option>
+                <option value="M">M (متوسط)</option>
+                <option value="L">L (كبير)</option>
+                <option value="XL">XL (كبير جداً)</option>
+            </select>
+        </div>
+
+        <button onclick="sendWhatsAppOrder('Classic Winter Jacket', 2950, 'size-jacket')">
+            شراء عبر واتسآب 💬
+        </button>
+    </div>
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1606813909304-7f6a3616f1c9?q=80&w=600&auto=format&fit=crop" alt="بلوفر صوف فاخر رمادي">
+        <h3>Luxury Wool Sweater</h3>
+        <p>1970 جنيه مصري</p>
+        
+        <div class="size-select-container">
+            <label for="size-sweater">اختر المقاس:</label>
+            <select id="size-sweater">
+                <option value="S" selected>S (صغير)</option>
+                <option value="M">M (متوسط)</option>
+                <option value="L">L (كبير)</option>
+                <option value="XL">XL (كبير جداً)</option>
+            </select>
+        </div>
+
+        <button onclick="sendWhatsAppOrder('Luxury Wool Sweater', 1970, 'size-sweater')">
+            شراء عبر واتسآب 💬
+        </button>
+    </div>
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1618354691267-3e25bb4f3b65?q=80&w=600&auto=format&fit=crop" alt="معطف شتوي طويل أنيق">
+        <h3>Long Winter Coat</h3>
+        <p>4270 جنيه مصري</p>
+        
+        <div class="size-select-container">
+            <label for="size-coat">اختر المقاس:</label>
+            <select id="size-coat">
+                <option value="S" selected>S (صغير)</option>
+                <option value="M">M (متوسط)</option>
+                <option value="L">L (كبير)</option>
+                <option value="XL">XL (كبير جداً)</option>
+            </select>
+        </div>
+
+        <button onclick="sendWhatsAppOrder('Long Winter Coat', 4270, 'size-coat')">
+            شراء عبر واتسآب 💬
+        </button>
+    </div>
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1600181954030-3b4b49e9b9b2?q=80&w=600&auto=format&fit=crop" alt="طاقية ووشاح صوف">
+        <h3>Beanie & Scarf Set</h3>
+        <p>1320 جنيه مصري</p>
+        
+        <div class="size-select-container">
+            <label for="color-set">اختر اللون:</label>
+            <select id="color-set">
+                <option value="رمادي داكن" selected>رمادي داكن</option>
+                <option value="أسود">أسود</option>
+                <option value="بيج">بيج</option>
+            </select>
+        </div>
+
+        <button onclick="sendWhatsAppOrder('Beanie & Scarf Set', 1320, 'color-set', true)">
+            شراء عبر واتسآب 💬
+        </button>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2025 Mora Store | جميع الحقوق محفوظة</p>
+    <p>
+        <a href="#">Instagram</a> |
+        <a href="#">Facebook</a> |
+        <a href="#">TikTok</a>
+    </p>
+</footer>
+
+<script>
+    // خطوة Shopify: يجب نقل هذا الكود بالكامل إلى ملف JS الخاص بقالبك أو وضعه داخل وسم <script> في نهاية ملف القالب
+    function sendWhatsAppOrder(productName, price, detailElementId1, detailElementId2 = null) {
+        let detail1 = document.getElementById(detailElementId1).value;
+        let itemDetail = '';
+        let isAccessory = (detailElementId1 === 'color-set');
+
+        if (detailElementId2 && detailElementId2 !== true) {
+            let detail2 = document.getElementById(detailElementId2).value;
+            itemDetail = `*المقاس المختار:* ${detail1}%0A*اللون المختار:* ${detail2}`;
+        } else if (isAccessory) {
+            itemDetail = `*اللون المختار:* ${detail1}`;
+        } else {
+            itemDetail = `*المقاس المختار:* ${detail1}`;
+        }
+
+        let message = `*🌟 طلب شراء جديد من المتجر 🌟*%0A%0A*📦 المنتج:* ${productName}%0A*🏷️ السعر:* ${price} جنيه مصري%0A${itemDetail}%0A%0A---%0A%0A*لإتمام الطلب يرجى إرسال الآتي:*%0A1. *الاسم الكامل:* %0A2. *رقم الهاتف:* %0A3. *العنوان بالتفصيل:* (محافظة - مدينة - حي - شارع)`;
+        
+        let url = `https://wa.me/201220308550?text=${message}`;
+        window.open(url, '_blank');
+    }
+</script>
+
+</body>
+</html>
